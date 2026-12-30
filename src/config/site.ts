@@ -26,7 +26,7 @@ export const site = {
     full: '321 Theis Rd., Sewell, NJ 08080',
     note: 'Co-located with VFW Post 6332 & American Legion Post 521 in the former Washington Township firehouse.',
   },
-  mailing: 'P.O. Box 8662, Sewell, NJ 08080',
+  mailing: 'P.O. Box 8662, Blackwood, NJ 08012',
 
   hours: 'Always open',
 
