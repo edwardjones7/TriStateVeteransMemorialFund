@@ -40,8 +40,11 @@ const footerSponsors = (await getCollection('sponsors')).filter((s) =>
           {site.phone}
         </a>
         <address class="mt-4 space-y-1 text-sm not-italic leading-relaxed text-bone/75">
-          <p>{site.address.full}</p>
-          <p>Mailing: {site.mailing}</p>
+          <p><strong class="font-semibold text-bone">Send mail to:</strong> {site.mailing}</p>
+          <p>
+            <strong class="font-semibold text-bone">Visit by appointment:</strong>
+            {site.address.full} (no mail accepted here)
+          </p>
           <p>
             <a href={`mailto:${site.email}`} class="link-underline"
               >{site.email}</a

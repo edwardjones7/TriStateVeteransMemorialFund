@@ -432,7 +432,9 @@ const involve = [
           class="size-4 text-red"
           aria-hidden="true"
         />
-        Find us at {site.address.full}
+        <span>
+          Visit us by appointment: {site.address.full}. Call <a href={site.phoneHref} class="link-underline whitespace-nowrap">{site.phone}</a>.
+        </span>
       </p>
       <Button href="/contact" variant="ghost">
         Directions &amp; contact

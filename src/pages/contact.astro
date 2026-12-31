@@ -200,11 +200,21 @@ const redirectUrl = `${site.url}/thank-you/`;
 
           <hr class="my-7 border-line" />
 
-          <Eyebrow>Visit us</Eyebrow>
+          <Eyebrow>Mailing address</Eyebrow>
+          <address class="mt-4 space-y-1 text-sm not-italic leading-relaxed text-ink">
+            <p class="font-medium">{site.mailing}</p>
+            <p class="text-ink-soft">Please send all mail and donations here.</p>
+          </address>
+
+          <hr class="my-7 border-line" />
+
+          <Eyebrow>Our location, by appointment only</Eyebrow>
           <address class="mt-4 space-y-1 text-sm not-italic leading-relaxed text-ink">
             <p class="font-medium">{site.address.full}</p>
             <p class="text-ink-soft">{site.address.note}</p>
-            <p class="text-ink-soft">Mailing: {site.mailing}</p>
+            <p class="text-ink-soft">
+              Call <a href={site.phoneHref} class="link-underline font-medium text-ink">{site.phone}</a> before you visit. We can't accept mail at this address.
+            </p>
             <p class="text-ink-soft">Hours: {site.hours}</p>
           </address>
         </div>

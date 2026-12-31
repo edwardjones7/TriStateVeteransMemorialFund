@@ -28,7 +28,7 @@ export const site = {
   },
   mailing: 'P.O. Box 8662, Blackwood, NJ 08012',
 
-  hours: 'Always open',
+  hours: 'By appointment',
 
   radio: '1210 AM',
 
